@@ -1,12 +1,12 @@
 # Template for satanmoo/homebrew-tap (Formula/ebook-capture.rb).
-# .github/workflows/release.yml fills in 0.3.0 and f9ae275e406b03a1cc758592ab632fb836bab3487a2134116b4eb688ab02a9e2 and commits
+# .github/workflows/release.yml fills in 0.4.0 and 94891e5fef6abf06e802bc5ed8ee039bc63f4d2393976abc769a7cb8bad41ba5 and commits
 # the result to the tap on every release; don't edit the tap's copy by hand.
 class EbookCapture < Formula
   desc "Capture ebook pages from 교보도서관 or a Chrome web viewer into a PDF"
   homepage "https://github.com/satanmoo/ebook-capture"
-  url "https://github.com/satanmoo/ebook-capture/releases/download/v0.3.0/ebook-capture-v0.3.0-macos.tar.gz"
-  version "0.3.0"
-  sha256 "f9ae275e406b03a1cc758592ab632fb836bab3487a2134116b4eb688ab02a9e2"
+  url "https://github.com/satanmoo/ebook-capture/releases/download/v0.4.0/ebook-capture-v0.4.0-macos.tar.gz"
+  version "0.4.0"
+  sha256 "94891e5fef6abf06e802bc5ed8ee039bc63f4d2393976abc769a7cb8bad41ba5"
   license "MIT"
 
   depends_on macos: :sonoma
